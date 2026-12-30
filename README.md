@@ -306,3 +306,12 @@ vprogs under a TN10 storm: our own vprog on vprogs master and tic-tac-toe, plus 
 ## Round 4 and later
 
 The **final** round-4 report (data up to 09:20 CEST 26 Sep) is [here](https://github.com/STP-KAS/tn10-storm-2026-09-26-r4). Later rounds: [5](https://github.com/STP-KAS/tn10-storm-2026-09-26-r5) · [6](https://github.com/STP-KAS/tn10-storm-2026-09-26-r6) · [7](https://github.com/STP-KAS/tn10-storm-2026-09-26-r7) · [8](https://github.com/STP-KAS/tn10-storm-2026-09-26-r8). Summary of all rounds: [tn10-storm-2026-09-25](https://github.com/STP-KAS/tn10-storm-2026-09-25).
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
